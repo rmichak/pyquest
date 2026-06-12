@@ -4,6 +4,8 @@ An interactive, gamified Python learning game that runs entirely in the browser.
 Built to run alongside an intro Python course: 10 stages, one topic each, with real
 Python executing in the page (no install, no backend, no accounts).
 
+**🎮 Play it: https://rmichak.github.io/pyquest/**
+
 ## Quick start
 
 ```bash
