@@ -32,6 +32,7 @@ function runPython(code, stdinLines = []) {
     input: stdinLines.join("\n") + (stdinLines.length ? "\n" : ""),
     encoding: "utf8",
     timeout: 5000,
+    cwd: tmp, // file-writing exercises must not litter the project root
   });
   return {
     ok: res.status === 0 && !res.error,
