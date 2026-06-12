@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PyQuest — Learn Python by Playing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80'>🐍</text></svg>">
+</head>
+<body>
+  <header id="topbar">
+    <div class="brand" id="brand-home" title="Back to map">
+      <span class="brand-icon">🐍</span>
+      <span class="brand-name">Py<em>Quest</em></span>
+    </div>
+    <div class="topbar-stats">
+      <div class="streak" id="streak-pill" title="Daily streak">🔥 <span id="streak-count">0</span></div>
+      <div class="xp-wrap" title="Experience points">
+        <div class="xp-level" id="xp-level">Lv 1</div>
+        <div class="xp-bar"><div class="xp-fill" id="xp-fill"></div></div>
+        <div class="xp-num" id="xp-num">0 XP</div>
+      </div>
+      <button class="badges-btn" id="badges-btn" title="Your badges">🏅 <span id="badge-count">0</span></button>
+    </div>
+  </header>
+
+  <main id="view"></main>
+
+  <div id="toast-zone"></div>
+  <div id="modal-zone"></div>
+  <canvas id="confetti-canvas"></canvas>
+
+  <div id="py-status" class="py-status loading">
+    <span class="py-dot"></span><span id="py-status-text">Starting Python engine…</span>
+  </div>
+
+  <!-- Stage content (data only) -->
+  <script src="data/stages/stage01.js"></script>
+  <script src="data/stages/stage02.js"></script>
+  <script src="data/stages/stage03.js"></script>
+  <script src="data/stages/stage04.js"></script>
+  <script src="data/stages/stage05.js"></script>
+  <script src="data/stages/stage06.js"></script>
+  <script src="data/stages/stage07.js"></script>
+  <script src="data/stages/stage08.js"></script>
+  <script src="data/stages/stage09.js"></script>
+  <script src="data/stages/stage10.js"></script>
+
+  <!-- Engine -->
+  <script src="js/pyrunner.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/exercises.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
